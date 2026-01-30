@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificates | Blue Line Refrigeration</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-blue: #003366;
+            --accent-blue: #007bff;
+            --light-grey: #f4f6f8;
+            --text-dark: #2c3e50;
+            --text-light: #5f6c7b;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.8;
+            background-color: var(--white);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+
+        header {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 0 5%;
+            height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .logo span { color: #4facfe; }
+
+        .nav-menu {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            color: var(--white);
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            padding: 10px 15px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .nav-menu a:hover {
+            background-color: rgba(255,255,255,0.1);
+            color: #4facfe;
+        }
+
+        .section {
+            padding: 80px 10%;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+            display: inline-block;
+            position: relative;
+        }
+
+        .section-header h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--accent-blue);
+            margin: 10px auto 0;
+        }
+
+        .section-header p {
+            font-size: 18px;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 20px auto 0;
+        }
+
+        .cert-bg { background-color: var(--light-grey); }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            justify-items: center;
+        }
+
+        .cert-card {
+            background: white;
+            padding: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            transition: transform 0.3s;
+            max-width: 350px;
+        }
+
+        .cert-card:hover { transform: scale(1.02); }
+
+        .cert-card img {
+            width: 100%;
+            height: auto;
+            border: 1px solid #eee;
+            border-radius: 4px;
+        }
+
+        .cert-title {
+            text-align: center;
+            padding: 15px 0 5px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            font-size: 16px;
+        }
+
+        .cert-desc {
+            text-align: center;
+            margin-top: 10px;
+            color: var(--text-light);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .additional-certs {
+            text-align: center;
+            margin-top: 50px;
+            padding: 40px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .additional-certs h3 {
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .additional-certs p {
+            font-size: 16px;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            color: #aaa;
+            padding: 70px 10% 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-col h4 { color: white; margin-bottom: 25px; font-size: 20px; }
+        .footer-col p { margin-bottom: 10px; }
+        .footer-col ul { list-style: none; }
+        .footer-col ul li { margin-bottom: 10px; border-bottom: 1px solid #333; padding-bottom: 10px; }
+        .footer-col a { color: #aaa; text-decoration: none; }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 20px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Blue Line <span>Refrigeration</span></div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Firm</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="clients.html">Clients</a></li>
+                <li><a href="certificates.html">Certificates</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section cert-bg">
+        <div class="section-header">
+            <h2>Quality Certifications</h2>
+            <p>We adhere to strict international standards for Quality, Environment, and Safety. Our certifications demonstrate our commitment to excellence and continuous improvement.</p>
+        </div>
+        
+        <div class="cert-grid">
+            <div class="cert-card">
+                <img src="1.jpg" alt="ISO 9001:2015 Certificate" onerror="this.src='https://via.placeholder.com/400x600?text=ISO+9001:2015+Certificate'">
+                <div class="cert-title">ISO 9001:2015</div>
+                <div class="cert-title" style="font-weight: 600; color: var(--text-light);">Quality Management System</div>
+                <div class="cert-desc">Ensures consistent delivery of quality products and services that meet customer requirements and applicable regulations.</div>
+            </div>
+
+            <div class="cert-card">
+                <img src="2.jpg" alt="ISO 14001:2015 Certificate" onerror="this.src='https://via.placeholder.com/400x600?text=ISO+14001:2015+Certificate'">
+                <div class="cert-title">ISO 14001:2015</div>
+                <div class="cert-title" style="font-weight: 600; color: var(--text-light);">Environmental Management</div>
+                <div class="cert-desc">Demonstrates our commitment to reducing environmental impact and using eco-friendly refrigerants and materials.</div>
+            </div>
+
+            <div class="cert-card">
+                <img src="3.jpg" alt="OHSAS 18001:2007 Certificate" onerror="this.src='https://via.placeholder.com/400x600?text=OHSAS+18001+Certificate'">
+                <div class="cert-title">OHSAS 18001:2007</div>
+                <div class="cert-title" style="font-weight: 600; color: var(--text-light);">Occupational Health & Safety</div>
+                <div class="cert-desc">Guarantees safe working conditions for our team and clients at all project sites.</div>
+            </div>
+        </div>
+
+        <div class="additional-certs">
+            <h3>Additional Certifications & Memberships</h3>
+            <p><strong>✓ GST Registered</strong> | <strong>✓ PAN Certified</strong> | <strong>✓ NSIC Registered</strong> | <strong>✓ FASSAI Compliant</strong></p>
+            <p>We also comply with all statutory requirements and local regulations for HVAC and electrical installations in India.</p>
+            <p style="margin-top: 20px; font-style: italic; color: var(--text-light);">Our commitment to quality and safety ensures that every project meets the highest industry standards.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Blue Line Refrigeration</h4>
+                <p>Your trusted partner for all HVAC and electrical contracting needs. We deliver quality, speed, and reliability.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <p><strong>Address:</strong> Ahilyabai Holkar Path, Above Perfect Motor Driving School, Talao Pali, Thane (W) – 400601</p>
+                <p><strong>Phone:</strong> +91 98200 12345</p>
+                <p><strong>Email:</strong> support@bluelinerefrigeration.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Blue Line Refrigeration. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
